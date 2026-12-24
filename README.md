@@ -1,9 +1,10 @@
 
 
 ## Levantar proyecto 
-
+```sh
 npm install
 npx ionic serve
+```
 
 ![Proyecto GeoReporte y recurso reports configurado en MockAPI](pruebas/capturas/00-mockapi.png)
 
