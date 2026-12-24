@@ -1,0 +1,9 @@
+node_modules/
+www/
+dist/
+.angular/
+.env*
+ensayo.json
+.gradle/
+build/
+local.properties

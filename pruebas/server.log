@@ -1,0 +1,11 @@
+http://127.0.0.1:8787/reports
+GET /reports 200
+GET /reports 200
+POST /reports 201
+GET /reports 200
+PUT /reports/a8d12d75-b939-422c-9ba8-494c17843997 200
+GET /reports 200
+POST /reports 201
+GET /reports 200
+DELETE /reports/3dc66d73-fc76-4528-8626-ea99586ea568 204
+GET /reports 200

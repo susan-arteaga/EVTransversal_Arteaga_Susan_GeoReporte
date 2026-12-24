@@ -1,0 +1,30 @@
+GET http://127.0.0.1:8787/reports 200 64 ms
+GET http://127.0.0.1:8787/reports 200 22 ms
+GET https://api.open-meteo.com/v1/forecast 200 5 ms
+POST http://127.0.0.1:8787/reports 201 7 ms
+GET http://127.0.0.1:8787/reports 200 19 ms
+PUT http://127.0.0.1:8787/reports/a8d12d75-b939-422c-9ba8-494c17843997 200 11 ms
+GeoReporte
+En línea
+INCIDENCIAS EN TERRENO
+Mis reportes
+Todos
+Pendiente
+En revisión
+Resuelto
+
+1 resultado
+
+Alumbrado · Media
+Luminaria apagada
+En revisión
+Reportes
+Nuevo
+Resumen
+GET http://127.0.0.1:8787/reports 200 8 ms
+GET https://api.open-meteo.com/v1/forecast 200 6 ms
+POST http://127.0.0.1:8787/reports 201 10 ms
+GET http://127.0.0.1:8787/reports 200 40 ms
+DELETE http://127.0.0.1:8787/reports/3dc66d73-fc76-4528-8626-ea99586ea568 204 10 ms
+GET http://127.0.0.1:8787/reports 200 40 ms
+OK búsqueda, reinicio y lectura
